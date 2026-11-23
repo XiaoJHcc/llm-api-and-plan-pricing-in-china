@@ -57,13 +57,10 @@
       "Gemini 4 Carbon",
       "Gemini 4 Neon",
       "Gemini 4 Hydrogen",
-      "GLM-5.3",
-      "GLM-5.3-Flash",
+      "GLM-5.4",
       "Kimi K3.1 Pro",
-      "Kimi K2.8 Preview",
       "DeepSeek V4.1 Flash",
       "Qwen 4 Max",
-      "Qwen 3.8 Flash",
       "MiniMax M3.1 Flash",
       "MiMo-V2.6-Pro",
       "MiMo-V2.6-Flash"
@@ -308,6 +305,7 @@
         }
       },
       "models": [
+        "GLM-5.4",
         "GLM-5.3",
         "GLM-5.3-Flash"
       ],
@@ -1582,6 +1580,22 @@
         "stats": { "cache_write": 4253548, "cache_hit": 152231866, "output": 690581 }
       },
       "models": {
+        "GLM-5.4": {
+          "default": {
+            "glm_coding_points": {
+              "input": 460,
+              "cache_hit": 110,
+              "output": 1600
+            }
+          },
+          "非高峰时段": {
+            "glm_coding_points": {
+              "input": 230,
+              "cache_hit": 55,
+              "output": 800
+            }
+          }
+        },
         "GLM-5.3": {
           "default": {
             "commandcode": { "input": 1.4, "cache_hit": 0.26, "output": 4.4 },
