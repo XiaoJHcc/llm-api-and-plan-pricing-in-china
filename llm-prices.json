@@ -44,8 +44,8 @@
     "models_dev": { "label": "models.dev 全模型价目", "url": "https://models.dev/api.json" },
     "openrouter": { "label": "OpenRouter 模型与价格", "url": "https://openrouter.ai/api/v1/models" }
   },
-  "usd_to_cny": 6.69,
-  "updated": "2026.11.21",
+  "usd_to_cny": 6.68,
+  "updated": "2026.11.23",
   "filter_defaults": {
     "models": [
       "Fable 5.2",
@@ -75,7 +75,8 @@
       "sub:MiMo Token Plan",
       "sub:百炼 Token Plan",
       "sub:OpenCode Go",
-      "sub:Ollama Cloud"
+      "sub:Ollama Cloud",
+      "sub:Gemini 订阅"
     ]
   },
   "billing_types": {
@@ -181,7 +182,43 @@
       "models": [
         "Grok 4.7"
       ],
+      "notes": [
+        {"kind": "warn", "label": "额度来源", "text": "额度来自网络来源，非官方公布。", "hover": "额度来自网络来源，非官方公布"}
+      ],
       "source": "https://x.ai/pricing"
+    },
+    "Gemini 订阅": {
+      "currency": "USD",
+      "type": "money_quota",
+      "billing": "per_model_floating_quota",
+      "plans": {
+        "Pro": {
+          "fee": 19.99,
+          "quota_5h_by_model": { "Gemini 4 Neon": 35, "Gemini 4 Hydrogen": 35 },
+          "quota_weekly_by_model": { "Gemini 4 Neon": 100, "Gemini 4 Hydrogen": 100 },
+          "excluded_models": ["Gemini 4 Carbon"]
+        },
+        "Ultra 5x": {
+          "fee": 99.99,
+          "quota_5h_by_model": { "Gemini 4 Carbon": 50, "Gemini 4 Neon": 150, "Gemini 4 Hydrogen": 150 },
+          "quota_weekly_by_model": { "Gemini 4 Carbon": 200, "Gemini 4 Neon": 600, "Gemini 4 Hydrogen": 600 }
+        },
+        "Ultra 20x": {
+          "fee": 199.99,
+          "quota_5h_by_model": { "Gemini 4 Carbon": 200, "Gemini 4 Neon": 600, "Gemini 4 Hydrogen": 600 },
+          "quota_weekly_by_model": { "Gemini 4 Carbon": 800, "Gemini 4 Neon": 2400, "Gemini 4 Hydrogen": 2400 }
+        }
+      },
+      "models": [
+        "Gemini 4 Carbon",
+        "Gemini 4 Neon",
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Argon"
+      ],
+      "notes": [
+        {"kind": "warn", "label": "额度来源", "text": "额度来自网络来源，非官方公布。", "hover": "额度来自网络来源，非官方公布"}
+      ],
+      "source": "https://one.google.com/about/ai-premium"
     },
     "Kimi 老会员": {
       "currency": "CNY",
