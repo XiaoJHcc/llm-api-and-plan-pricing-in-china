@@ -940,7 +940,7 @@
       "groups": {
         "packy_cc_sale": { "label": "cc-sale" },
         "packy_codex_sale": { "label": "codex-sale",
-          "note": "中转站 GPT 可能降智" },
+          "note": "OpenAI 风控会对识别到的中转站账号进行降智" },
         "packy_grok_sale": { "label": "grok-sale",
           "note": "缓存可能不生效，实际花费高于此折算价" },
         "packy_gemini_slb": { "label": "gemini-slb" },
@@ -1096,10 +1096,16 @@
       "weights": {
         "cache_write_30min": 1,
         "cache_hit": 30,
-        "output": 0.2
+        "output": 0.1
       },
-      "weights_note": "估算值，未经实测",
-      "hit_rate": { "estimated": true },
+      "weights_note": "来自个人使用 Codex 实测 (2026.11)",
+      "weights_notes": {
+        "output": { "kind": "good", "text": "雷霆不思考，输出使用量较低。" }
+      },
+      "hit_rate": {
+        "estimated": false,
+        "stats": { "cache_write": 23622664, "cache_hit": 679233778, "output": 2104264 }
+      },
       "models": {
         "GPT 6.2 Astra": {
           "≤272K": {
@@ -1477,12 +1483,18 @@
     },
     "Google": {
       "weights": {
-        "input": 1,
-        "cache_hit": 30,
+        "input": 5,
+        "cache_hit": 26,
         "output": 0.2
       },
-      "weights_note": "估算值，未经实测",
-      "hit_rate": { "estimated": true },
+      "weights_note": "来自个人使用 Antigravity 实测 (2026.11)",
+      "weights_notes": {
+        "input": { "kind": "warn", "text": "Antigravity 的缓存命中极差，可能会在 Google 优化后缓解" }
+      },
+      "hit_rate": {
+        "estimated": false,
+        "stats": { "cache_write": 20542396, "cache_hit": 106412879, "output": 1027222 }
+      },
       "models": {
         "Gemini 4 Carbon": {
           "default": [
@@ -1570,7 +1582,7 @@
         "cache_hit": 30,
         "output": 0.2
       },
-      "weights_note": "来自个人使用 ZCode 实测",
+      "weights_note": "来自个人使用 ZCode 实测 (2026.9)",
       "weights_notes": {
         "input": { "kind": "good", "text": "GLM 搭配 ZCode 缓存命中有优化，写入较少。" }
       },
@@ -1724,7 +1736,7 @@
         "cache_hit": 30,
         "output": 0.2
       },
-      "weights_note": "来自个人使用 Kimi Code 实测",
+      "weights_note": "来自个人使用 Kimi Code 实测 (2026.7~10)",
       "weights_notes": {
         "input": { "kind": "good", "text": "Kimi 搭配 Kimi Code 缓存命中有优化，写入较少。" }
       },
@@ -1871,10 +1883,10 @@
         "cache_hit": 50,
         "output": 0.2
       },
-      "weights_note": "来自个人使用 DeepSeek Harness 实测（缓存命中权重按实际使用调高）",
+      "weights_note": "来自个人使用 DeepSeek Harness 实测",
       "weights_notes": {
-        "input": { "kind": "good", "text": "DeepSeek 缓存技术先进，长时间不过期，命中率接近理论上限。" },
-        "cache_hit": { "kind": "warn", "text": "DeepSeek 需要过长的思考和尝试次数，导致完成相同任务时上下文显著拉长，该权重调高更接近实际比例。" }
+        "input": { "kind": "good", "text": "DeepSeek 缓存技术先进，长时间不过期" },
+        "cache_hit": { "kind": "warn", "text": "DeepSeek 倾向于频繁穷举试错来确保任务完成，调用次数较多，使得缓存使用量较多。" }
       },
       "hit_rate": {
         "estimated": false,
