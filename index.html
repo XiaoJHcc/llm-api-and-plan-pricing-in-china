@@ -684,16 +684,13 @@ table.raw{border-collapse:separate;border-spacing:0;table-layout:fixed;width:max
   </div>
 </template>
 
+<script src="llm-prices.js"></script>
 <script>
-(async function main(){
-let DATA;
-try {
-  const res = await fetch('llm-prices.json', {cache: 'no-cache'});
-  if (!res.ok) throw new Error('HTTP ' + res.status);
-  DATA = await res.json();
-} catch (e) {
+(function main(){
+const DATA = window.LLM_PRICES;
+if (!DATA) {
   document.getElementById('compareBox').innerHTML =
-    '<div class="loadfail">无法读取 llm-prices.json。请通过本地 HTTP 服务打开本页，例如 <code>python -m http.server</code> 后访问 http://localhost:8000</div>';
+    '<div class="loadfail">无法读取 llm-prices.js。请确认它与 index.html 位于同一目录后重新打开。</div>';
   return;
 }
 /* ---------- 限期值与常态值（候选数组） ----------
@@ -1369,7 +1366,7 @@ function heatColor(v){
 /* ---------- 筛选（默认折叠；仅影响综合对比主表）：行按 data-m 显隐并自动剔除空行，
    渠道列按 data-ch 灰化/重排，且可见行中无任何数值的计划列自动整列剔除（空列） ---------- */
 (function filter(){
-  /* 默认勾选（模型 + 渠道）在 llm-prices.json 的 filter_defaults 中维护；缺省或为空则全部勾选 */
+  /* 默认勾选（模型 + 渠道）在 llm-prices.js 的 filter_defaults 中维护；缺省或为空则全部勾选 */
   const defs = DATA.filter_defaults || {};
   const defSet = new Set(defs.models || []);
   const useDef = defSet.size > 0;

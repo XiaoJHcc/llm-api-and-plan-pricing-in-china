@@ -1,9 +1,9 @@
 # AGENTS.md
 
-国内大模型综合使用成本对比页：`llm-prices.json` 驱动、`index.html` 单文件渲染，无构建 / 无依赖 / 无外部请求（只 fetch 自己的 JSON）。**本文件只管「怎么录入数据才能算出正确的值」**；渲染与算法的实现细节一律读 `index.html`（区块都是具名 IIFE：`main` / `compare` / `filter` / `overview` / `plans` / `raw`，按函数名 grep）。
+国内大模型综合使用成本对比页：`llm-prices.js` 驱动、`index.html` 单文件渲染，无构建 / 无依赖 / 无外部请求。**本文件只管「怎么录入数据才能算出正确的值」**；渲染与算法的实现细节一律读 `index.html`（区块都是具名 IIFE：`main` / `compare` / `filter` / `overview` / `plans` / `raw`，按函数名 grep）。
 
-改价格数据 = 只改 `llm-prices.json`；改页面功能 = 可改 `index.html`。
-预览 `python -m http.server` 或 `http-server`（`file://` 打开会 fetch 失败）
+改价格数据 = 只改 `llm-prices.js`（数据对象赋值给 `window.LLM_PRICES`，内容保持 JSON 语法）；改页面功能 = 可改 `index.html`。
+直接用浏览器打开 `index.html`，无需启动 HTTP 服务。
 
 ## 一、核心规则
 

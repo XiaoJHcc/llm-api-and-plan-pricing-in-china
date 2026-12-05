@@ -1,4 +1,4 @@
-{
+window.LLM_PRICES = {
   "components": {
     "input": "输入",
     "cache_write": "缓存写入",
@@ -2814,3 +2814,4 @@
     }
   }
 }
+;
