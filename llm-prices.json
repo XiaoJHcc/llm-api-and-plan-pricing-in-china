@@ -45,7 +45,7 @@
     "openrouter": { "label": "OpenRouter 模型与价格", "url": "https://openrouter.ai/api/v1/models" }
   },
   "usd_to_cny": 6.66,
-  "updated": "2026.11.26",
+  "updated": "2026.12.05",
   "filter_defaults": {
     "models": [
       "Fable 5.2",
@@ -61,6 +61,7 @@
       "Kimi K3.1 Pro",
       "DeepSeek V4.1 Flash",
       "Qwen 4 Max",
+      "MiniMax M4",
       "MiniMax M3.1 Flash",
       "MiMo-V2.6-Pro",
       "MiMo-V2.6-Flash"
@@ -423,19 +424,17 @@
       },
       "models": [
         "Doubao Seed 2.0 Mini",
-        "Doubao Seed 2.0 Lite",
         "Doubao Seed 2.1 Lite",
         "DeepSeek V4 Flash",
         "GLM-5.3-Flash",
-        "Doubao Seed 2.1 Turbo",
         "Doubao Seed 2.1 Pro",
         "Doubao Seed Evolving",
-        "MiniMax M3",
+        "GLM-5.4",
         "GLM-5.3",
-        "Kimi K2.7 Code",
         "Kimi K2.8 Preview",
         "DeepSeek V4 Pro",
         "DeepSeek V4.1 Flash",
+        "DeepSeek V4.1 Flash Economy",
         "Kimi K3",
         "Kimi K3.1 Pro"
       ],
@@ -460,12 +459,14 @@
             "Grok 4.7": 15,
             "Grok 4.6": 15,
             "GPT 5.6 Luna": 15,
+            "GLM-5.4": 15,
             "GLM-5.3-Flash": 60,
             "GLM-5.3": 15,
             "GLM-5.2": 60,
             "Kimi K3": 15,
             "Kimi K2.7 Code": 60,
             "Kimi K2.6": 60,
+            "MiniMax M4": 15,
             "MiniMax M3.1 Flash": 20,
             "MiniMax M3": 60,
             "MiniMax M2.7": 60,
@@ -495,10 +496,10 @@
           "quota_weekly": 120,
           "quota_monthly": 240,
           "quota_monthly_by_model": {
-            "GLM-5.3-Flash": 180, "GLM-5.3": 120, "GLM-5.2": 180, "Kimi K3": 60,
+            "GLM-5.4": 60, "GLM-5.3-Flash": 180, "GLM-5.3": 120, "GLM-5.2": 180, "Kimi K3": 60,
             "Kimi K2.7 Code": 180, "Kimi K2.6": 240, "LongCat-2.0": 240,
             "MiMo-V2.6-Flash": 120, "MiMo-V2.6-Pro": 60, "MiMo-V2.5": 120, "MiMo-V2.5-Pro": 60,
-            "MiniMax M3.1 Flash": 80, "MiniMax M3": 180, "MiniMax M2.7": 240,
+            "MiniMax M4": 60, "MiniMax M3.1 Flash": 80, "MiniMax M3": 180, "MiniMax M2.7": 240,
             "Muse Spark 1.3 Contributor": 120, "Muse Spark 1.2 Contributor": 120,
             "Qwen 4 Max": 60, "Qwen 3.8 Max": 60, "Qwen 3.8 Flash": 90, "Qwen 3.7 Plus": 180,
             "DeepSeek V4.1 Flash": 120, "DeepSeek V4 Pro": 60, "DeepSeek V4 Flash": 120,
@@ -512,12 +513,14 @@
         "Grok 4.7",
         "Grok 4.6",
         "GPT 5.6 Luna",
+        "GLM-5.4",
         "GLM-5.3-Flash",
         "GLM-5.3",
         "GLM-5.2",
         "Kimi K3",
         "Kimi K2.7 Code",
         "Kimi K2.6",
+        "MiniMax M4",
         "MiniMax M3.1 Flash",
         "MiniMax M3",
         "MiniMax M2.7",
@@ -576,6 +579,7 @@
         "Kimi K3.1 Pro",
         "Kimi K2.7 Code",
         "Kimi K2.6",
+        "GLM-5.4",
         "GLM-5.3",
         "GLM-5.3-Flash",
         "GLM-5.2",
@@ -621,13 +625,13 @@
           ],
           "quota_monthly_by_model": {
             "GPT 6 Luna": 6, "GPT 5.6 Luna": 6, "Grok 4.5": 6,
-            "GLM-5.3": 10, "GLM-5.3-Flash": 10, "GLM-5.2": 10, "GLM-5.1": 6,
+            "GLM-5.4": 6, "GLM-5.3": 10, "GLM-5.3-Flash": 10, "GLM-5.2": 10, "GLM-5.1": 6,
             "Kimi K3": 8, "Kimi K3.1 Pro": 6, "Kimi K2.7 Code": 9, "Kimi K2.6": 6,
             "DeepSeek V4.1 Flash": 10, "DeepSeek V4 Pro": 6, "DeepSeek V4 Flash": 6,
             "DeepSeek V4 Flash Vision Exp": 6,
             "Qwen 3.8 Max": 7, "Qwen 3.8 Flash": 6, "Qwen 3.7 Max": 10, "Qwen 3.7 Plus": 10,
             "Qwen 3.6 Plus": 10, "Qwen 3.7 Flash": 6, "Hy4": 6, "Hy3": 10,
-            "MiniMax M3.1 Flash": 6, "MiniMax M3": 8, "MiniMax M2.7": 6, "MiniMax M2.5": 6,
+            "MiniMax M4": 6, "MiniMax M3.1 Flash": 6, "MiniMax M3": 8, "MiniMax M2.7": 6, "MiniMax M2.5": 6,
             "MiMo-V2.6-Pro": 6, "MiMo-V2.6-Flash": 6, "MiMo-V2.5-Pro": 6, "MiMo-V2.5": 6,
             "LongCat-2.0": 10, "Muse Spark 1.3 Contributor": 6, "Muse Spark 1.2 Contributor": 6
           }
@@ -640,11 +644,13 @@
           "quota_monthly_by_model": {
             "GPT 5.6 Sol": 20,
             "GLM-5.2": 70,
+            "GLM-5.4": 15,
             "Hy3": 70,
             "Kimi K2.7 Code": 60,
             "DeepSeek V4 Flash": 60,
             "DeepSeek V4.1 Flash": 100,
             "LongCat-2.0": 50,
+            "MiniMax M4": 20,
             "MiniMax M3.1 Flash": 20,
             "MiniMax M3": 47,
             "GLM-5.3-Flash": 100,
@@ -704,11 +710,13 @@
             "GPT 6.1 Terra": 20,
             "GPT 5.6 Sol": 80,
             "GLM-5.2": 80,
+            "GLM-5.4": 25,
             "Hy3": 80,
             "Kimi K2.7 Code": 70,
             "DeepSeek V4 Flash": 70,
             "DeepSeek V4.1 Flash": 110,
             "LongCat-2.0": 60,
+            "MiniMax M4": 30,
             "MiniMax M3.1 Flash": 30,
             "MiniMax M3": 57,
             "GLM-5.3-Flash": 110,
@@ -764,11 +772,13 @@
             "GPT 6.1 Terra": 100,
             "GPT 5.6 Sol": 150,
             "GLM-5.2": 150,
+            "GLM-5.4": 150,
             "Hy3": 150,
             "Kimi K2.7 Code": 150,
             "DeepSeek V4 Flash": 150,
             "DeepSeek V4.1 Flash": 150,
             "LongCat-2.0": 150,
+            "MiniMax M4": 150,
             "MiniMax M3.1 Flash": 150,
             "MiniMax M3": 150,
             "GLM-5.3-Flash": 150,
@@ -822,11 +832,13 @@
             "GPT 6.1 Terra": 200,
             "GPT 5.6 Sol": 300,
             "GLM-5.2": 300,
+            "GLM-5.4": 300,
             "Hy3": 300,
             "Kimi K2.7 Code": 300,
             "DeepSeek V4 Flash": 300,
             "DeepSeek V4.1 Flash": 300,
             "LongCat-2.0": 300,
+            "MiniMax M4": 300,
             "MiniMax M3.1 Flash": 300,
             "MiniMax M3": 300,
             "GLM-5.3-Flash": 300,
@@ -890,6 +902,7 @@
         "Gemini 4 Argon",
         "Gemini 4 Carbon",
         "Gemini 4 Neon",
+        "GLM-5.4",
         "GLM-5.3",
         "GLM-5.3-Flash",
         "GLM-5.2",
@@ -908,6 +921,7 @@
         "Qwen 3.6 Plus",
         "Hy4",
         "Hy3",
+        "MiniMax M4",
         "MiniMax M3.1 Flash",
         "MiniMax M3",
         "MiniMax M2.7",
@@ -945,6 +959,7 @@
           "note": "缓存可能不生效，实际花费高于此折算价" },
         "packy_gemini_slb": { "label": "gemini-slb" },
         "packy_glm_sale": { "label": "glm-sale" },
+        "packy_zai_officially": { "label": "zai-officially" },
         "packy_bailian": { "label": "bailian" },
         "packy_deepseek_sale": { "label": "deepseek-sale" },
         "packy_kimi_sale": { "label": "kimi-sale" }
@@ -1593,11 +1608,21 @@
       "models": {
         "GLM-5.4": {
           "default": {
+            "commandcode": { "input": 1.4, "cache_hit": 0.26, "output": 4.4 },
+            "opencode": { "input": 1.4, "cache_hit": 0.26, "output": 4.4 },
+            "ollama": { "input": 1.4, "cache_hit": 0.26, "output": 4.4 },
+            "usd": { "input": 1.4, "cache_hit": 0.26, "output": 4.4 },
+            "cny": { "input": 8, "cache_hit": 2, "output": 28 },
             "glm_coding_points": {
               "input": 460,
               "cache_hit": 110,
               "output": 1600
-            }
+            },
+            "packy_zai_officially": { "input": 7.2, "cache_hit": 1.8, "output": 25.2 },
+            "ark_afp": [
+              { "input": 450, "cache_hit": 450, "output": 450 },
+              { "input": 360, "cache_hit": 360, "output": 360, "until": "2026-12-07" }
+            ]
           },
           "非高峰时段": {
             "glm_coding_points": {
@@ -1766,7 +1791,7 @@
             "commandcode": { "input": 2, "cache_hit": 0.2, "output": 10 },
             "ark_afp": [
               { "input": 700, "cache_hit": 700, "output": 700 },
-              { "input": 350, "cache_hit": 350, "output": 350, "from": "2026-10-24", "until": "2026-11-09" }
+              { "input": 350, "cache_hit": 350, "output": 350, "from": "2026-10-24", "until": "2027-01-31" }
             ]
           }
         },
@@ -1822,10 +1847,7 @@
               "cache_hit": 1.3,
               "output": 27
             },
-            "ark_afp": [
-              { "input": 800, "cache_hit": 800, "output": 800 },
-              { "input": 480, "cache_hit": 480, "output": 480, "from": "2026-09-17", "until": "2026-12-14" }
-            ]
+            "ark_afp": { "input": 480, "cache_hit": 480, "output": 480 }
           }
         },
         "Kimi K2.7 Code": {
@@ -1846,8 +1868,7 @@
               "input": 6.5,
               "cache_hit": 1.3,
               "output": 27
-            },
-            "ark_afp": { "input": 450, "cache_hit": 450, "output": 450 }
+            }
           }
         },
         "Kimi K2.6": {
@@ -1919,7 +1940,7 @@
             },
             "ark_afp": [
               { "input": 250, "cache_hit": 250, "output": 250 },
-              { "input": 125, "cache_hit": 125, "output": 125, "from": "2026-09-15", "until": "2026-12-30" }
+              { "input": 75, "cache_hit": 75, "output": 75, "until": "2027-01-31" }
             ],
             "packy_deepseek_sale": { "input": 0.8, "cache_hit": 0.016, "output": 3.2 }
           },
@@ -1951,6 +1972,11 @@
               "cache_hit": 10,
               "output": 400
             }
+          }
+        },
+        "DeepSeek V4.1 Flash Economy": {
+          "default": {
+            "ark_afp": { "input": 100, "cache_hit": 100, "output": 100 }
           }
         },
         "DeepSeek V4 Pro": {
@@ -2386,6 +2412,14 @@
       "weights_note": "估算值，未经实测",
       "hit_rate": { "estimated": true },
       "models": {
+        "MiniMax M4": {
+          "default": {
+            "commandcode": { "input": 0.8, "cache_hit": 0.05, "output": 3.1 },
+            "opencode": { "input": 0.8, "cache_hit": 0.05, "output": 3.1 },
+            "usd": { "input": 0.8, "cache_hit": 0.05, "output": 3.1 },
+            "cny": { "input": 5, "cache_hit": 0.3, "output": 20 }
+          }
+        },
         "MiniMax M3.1 Flash": {
           "default": {
             "commandcode": { "input": 0.15, "cache_hit": 0.015, "output": 0.6 },
@@ -2413,8 +2447,7 @@
               "cache_hit": 0.06,
               "output": 1.2
             },
-            "ollama": { "input": 0.6, "cache_hit": 0.12, "output": 2.4 },
-            "ark_afp": { "input": 250, "cache_hit": 250, "output": 250 }
+            "ollama": { "input": 0.6, "cache_hit": 0.12, "output": 2.4 }
           },
           ">512K": {
             "commandcode": { "input": 0.3, "cache_hit": 0.06, "output": 1.2 },
@@ -2433,8 +2466,7 @@
               "cache_hit": 0.06,
               "output": 1.2
             },
-            "ollama": { "input": 0.6, "cache_hit": 0.12, "output": 2.4 },
-            "ark_afp": { "input": 250, "cache_hit": 250, "output": 250 }
+            "ollama": { "input": 0.6, "cache_hit": 0.12, "output": 2.4 }
           }
         },
         "MiniMax M2.7": {
@@ -2629,8 +2661,7 @@
               "input": 3,
               "cache_hit": 0.6,
               "output": 15
-            },
-            "ark_afp": { "input": 250, "cache_hit": 250, "output": 250 }
+            }
           }
         },
         "Doubao Seed Evolving": {
@@ -2664,8 +2695,7 @@
               "input": 0.6,
               "cache_hit": 0.12,
               "output": 3.6
-            },
-            "ark_afp": { "input": 50, "cache_hit": 50, "output": 50 }
+            }
           },
           "≤128K": {
             "usd": {
@@ -2677,8 +2707,7 @@
               "input": 0.9,
               "cache_hit": 0.18,
               "output": 5.4
-            },
-            "ark_afp": { "input": 50, "cache_hit": 50, "output": 50 }
+            }
           },
           "≤256K": {
             "usd": {
@@ -2690,8 +2719,7 @@
               "input": 1.8,
               "cache_hit": 0.36,
               "output": 10.8
-            },
-            "ark_afp": { "input": 50, "cache_hit": 50, "output": 50 }
+            }
           }
         },
         "Doubao Seed 2.0 Mini": {
