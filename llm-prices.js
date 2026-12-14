@@ -45,13 +45,13 @@ window.LLM_PRICES = {
     "openrouter": { "label": "OpenRouter 模型与价格", "url": "https://openrouter.ai/api/v1/models" }
   },
   "usd_to_cny": 6.66,
-  "updated": "2026.12.05",
+  "updated": "2026.12.14",
   "filter_defaults": {
     "models": [
       "Fable 5.2",
       "Opus 5.5",
       "Sonnet 5.5",
-      "GPT 6.2 Astra",
+      "GPT 6.3 Astra",
       "GPT 6.2 Sol",
       "Grok 4.7",
       "Gemini 4 Carbon",
@@ -101,21 +101,21 @@ window.LLM_PRICES = {
       "plans": {
         "Pro": {
           "fee": 20,
-          "quota_5h_by_model": { "Fable 5.1": 30.3, "Opus 5.5": 143.1, "Sonnet 5.5": 152.3 },
-          "quota_weekly_by_model": { "Fable 5.1": 57.3, "Opus 5.5": 271.1, "Sonnet 5.5": 288.4 }
+          "quota_5h_by_model": { "Opus 5.5": 35.34, "Sonnet 5.5": 37.23 },
+          "quota_weekly_by_model": { "Opus 5.5": 271.85, "Sonnet 5.5": 286.38 }
         },
-        "Max 5x": {
+        "Max": {
           "fee": 100,
-          "quota_5h_by_model": { "Fable 5.1": 151.1, "Opus 5.5": 695.7, "Sonnet 5.5": 761.3 },
-          "quota_weekly_by_model": { "Fable 5.1": 286.1, "Opus 5.5": 1317.6, "Sonnet 5.5": 1441.9 }
+          "quota_5h_by_model": { "Fable 5.2": 37.19, "Fable 5.1": 76.38, "Opus 5.5": 171.75, "Sonnet 5.5": 177.57 },
+          "quota_weekly_by_model": { "Fable 5.2": 361.1, "Fable 5.1": 293.77, "Opus 5.5": 1320, "Sonnet 5.5": 1365.92 }
         },
-        "Max 20x": {
+        "Ultra": {
           "fee": 200,
-          "quota_5h_by_model": { "Fable 5.1": 302, "Opus 5.5": 1424.8, "Sonnet 5.5": 1522.3 },
-          "quota_weekly_by_model": { "Fable 5.1": 572, "Opus 5.5": 2698.6, "Sonnet 5.5": 2883.4 }
+          "quota_weekly_by_model": { "Fable 5.2": 704.9, "Fable 5.1": 573.46, "Opus 5.5": 2706, "Sonnet 5.5": 2891.31 }
         }
       },
       "models": [
+        "Fable 5.2",
         "Fable 5.1",
         "Fable 5",
         "Opus 5.5",
@@ -126,7 +126,7 @@ window.LLM_PRICES = {
         "Haiku 4.5"
       ],
       "notes": [
-        {"kind": "warn", "label": "额度来源", "text": "SemiAnalysis 2026-10-05 限额实测（±5%），各模型额度不同，部分为外推；第三方数据，非官方公布。", "link": "https://newsletter.semianalysis.com/p/anthropic-subscriptions-offer-5x", "hover": "额度来自 SemiAnalysis 限额实测，非官方公布"},
+        {"kind": "warn", "label": "额度来源", "text": "ModelDial 实测与公开样本（2026-12-12），第三方数据，非官方公布。", "link": "https://modeldial.com/subscriptions", "hover": "额度来自 ModelDial 实测，非官方公布"},
         {"kind": "warn", "label": "封号", "text": "你买不到。"}
       ],
       "source": "https://claude.com/pricing"
@@ -138,24 +138,74 @@ window.LLM_PRICES = {
       "plans": {
         "Plus": {
           "fee": 20,
-          "quota_weekly_by_model": { "GPT 6.1 Sol": 48.6 }
+          "quota_5h_by_model": {
+            "GPT 6.3 Astra": 16,
+            "GPT 6.2 Sol": 8.8,
+            "GPT 6.2 Astra": 7.86,
+            "GPT 6.1 Sol": 7.8,
+            "GPT 6.1 Terra": 7.8,
+            "GPT 6 Astra": 11,
+            "GPT 6 Sol": 11,
+            "GPT 5.6 Sol": 14.4
+          },
+          "quota_weekly_by_model": {
+            "GPT 6.3 Astra": 98.8,
+            "GPT 6.2 Sol": 52.8,
+            "GPT 6.2 Astra": 47.14,
+            "GPT 6.1 Sol": 46.8,
+            "GPT 6.1 Terra": 46.8,
+            "GPT 6 Astra": 66,
+            "GPT 6 Sol": 66,
+            "GPT 5.6 Sol": 86.4
+          }
         },
         "Pro 100": {
           "fee": 100,
-          "quota_weekly_by_model": { "GPT 6 Astra": 333.5, "GPT 6.1 Sol": 242.8 }
+          "quota_weekly_by_model": {
+            "GPT 6.3 Astra": 1000.78,
+            "GPT 6.2 Sol": 534.83,
+            "GPT 6.2 Astra": 477.53,
+            "GPT 6.1 Sol": 480.92,
+            "GPT 6.1 Terra": 480.92,
+            "GPT 6 Astra": 668.54,
+            "GPT 6 Sol": 664.34,
+            "GPT 5.6 Sol": 939.95
+          }
         },
         "Pro 200": {
           "fee": 200,
-          "quota_weekly_by_model": { "GPT 6 Astra": 667, "GPT 6.1 Sol": 479.6 }
+          "quota_weekly_by_model": {
+            "GPT 6.3 Astra": 2001.56,
+            "GPT 6.2 Sol": 1069.66,
+            "GPT 6.2 Astra": 955.05,
+            "GPT 6.1 Sol": 961.85,
+            "GPT 6.1 Terra": 961.85,
+            "GPT 6 Astra": 1337.08,
+            "GPT 6 Sol": 1328.68,
+            "GPT 5.6 Sol": 1879.89
+          }
         },
         "Pro 500": {
           "fee": 500,
-          "quota_weekly_by_model": { "GPT 6 Astra": 1601, "GPT 6.1 Sol": 1199 }
+          "quota_weekly_by_model": {
+            "GPT 6.3 Astra": 4805.27,
+            "GPT 6.2 Sol": 2568,
+            "GPT 6.2 Astra": 2292.86,
+            "GPT 6.1 Sol": 2486,
+            "GPT 6.1 Terra": 2486,
+            "GPT 6 Astra": 3210,
+            "GPT 6 Sol": 3425.92,
+            "GPT 5.6 Sol": 4847.17
+          }
         }
       },
       "models": [
-        "GPT 6 Astra",
+        "GPT 6.3 Astra",
+        "GPT 6.2 Astra",
+        "GPT 6.2 Sol",
         "GPT 6.1 Sol",
+        "GPT 6.1 Terra",
+        "GPT 6 Astra",
         "GPT 6 Sol",
         "GPT 6 Luna",
         "GPT 5.6 Sol",
@@ -163,7 +213,7 @@ window.LLM_PRICES = {
         "GPT 5.6 Luna"
       ],
       "notes": [
-        {"kind": "warn", "label": "额度来源", "text": "SemiAnalysis 2026-10-05 限额实测（±5%），各模型额度不同，部分为外推；第三方数据，非官方公布。9/29 前购买的 $200 套餐额度只保留到 10/29。", "link": "https://newsletter.semianalysis.com/p/anthropic-subscriptions-offer-5x", "hover": "额度来自 SemiAnalysis 限额实测，非官方公布"}
+        {"kind": "warn", "label": "额度来源", "text": "ModelDial 实测与公开样本（2026-12-12），第三方数据，非官方公布；2026-11-26 官方计量修复后，6.2 Sol 下调 20%、6.2 Astra 下调 28.6%。", "link": "https://modeldial.com/subscriptions", "hover": "额度来自 ModelDial 实测，非官方公布"}
       ],
       "source": "https://chatgpt.com/zh-Hans-CN/pricing/"
     },
@@ -192,8 +242,8 @@ window.LLM_PRICES = {
       "plans": {
         "Pro": {
           "fee": 19.99,
-          "quota_5h_by_model": { "Gemini 4 Carbon": 10, "Gemini 4 Neon": 35, "Gemini 4 Hydrogen": 35 },
-          "quota_weekly_by_model": { "Gemini 4 Carbon": 30, "Gemini 4 Neon": 100, "Gemini 4 Hydrogen": 100 }
+          "quota_5h_by_model": { "Gemini 4 Carbon": 10, "Gemini 4 Neon": 30, "Gemini 4 Hydrogen": 30 },
+          "quota_weekly_by_model": { "Gemini 4 Carbon": 40, "Gemini 4 Neon": 120, "Gemini 4 Hydrogen": 120 }
         },
         "Ultra 5x": {
           "fee": 99.99,
@@ -1122,6 +1172,26 @@ window.LLM_PRICES = {
         "stats": { "cache_write": 23622664, "cache_hit": 679233778, "output": 2104264 }
       },
       "models": {
+        "GPT 6.3 Astra": {
+          "≤272K": {
+            "commandcode": { "input": 8, "cache_write_30min": 10, "cache_hit": 0.4, "output": 40 },
+            "usd": {
+              "input": 8,
+              "cache_write_30min": 10,
+              "cache_hit": 0.4,
+              "output": 40
+            }
+          },
+          ">272K": {
+            "commandcode": { "input": 16, "cache_write_30min": 20, "cache_hit": 0.8, "output": 60 },
+            "usd": {
+              "input": 16,
+              "cache_write_30min": 20,
+              "cache_hit": 0.8,
+              "output": 60
+            }
+          }
+        },
         "GPT 6.2 Astra": {
           "≤272K": {
             "commandcode": { "input": 8, "cache_write_30min": 10, "cache_hit": 0.4, "output": 40 },
