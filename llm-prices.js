@@ -45,7 +45,7 @@ window.LLM_PRICES = {
     "openrouter": { "label": "OpenRouter 模型与价格", "url": "https://openrouter.ai/api/v1/models" }
   },
   "usd_to_cny": 6.66,
-  "updated": "2026.12.14",
+  "updated": "2026.12.22",
   "filter_defaults": {
     "models": [
       "Fable 5.2",
@@ -293,6 +293,7 @@ window.LLM_PRICES = {
         }
       },
       "models": [
+        "Kimi K3.2 Flash",
         "Kimi K3.1 Pro",
         "Kimi K3.1 Pro Highspeed",
         "Kimi K3",
@@ -320,6 +321,7 @@ window.LLM_PRICES = {
         "Ultra": { "fee": 1399 }
       },
       "models": [
+        "Kimi K3.2 Flash",
         "Kimi K3.1 Pro",
         "Kimi K3.1 Pro Highspeed",
         "Kimi K3",
@@ -1840,6 +1842,17 @@ window.LLM_PRICES = {
         "stats": { "cache_write": 46175031, "cache_hit": 1701238549, "output": 8950506 }
       },
       "models": {
+        "Kimi K3.2 Flash": {
+          "default": {
+            "cny": {
+              "input": 2,
+              "cache_write_5min": 2,
+              "cache_write_1h": 4,
+              "cache_hit": 0.04,
+              "output": 8
+            }
+          }
+        },
         "Kimi K3.1 Pro": {
           "default": {
             "usd": {
