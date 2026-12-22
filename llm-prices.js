@@ -56,9 +56,10 @@ window.LLM_PRICES = {
       "Grok 4.7",
       "Gemini 4 Carbon",
       "Gemini 4 Neon",
-      "Gemini 4 Hydrogen",
+      "Gemini Helium",
       "GLM-5.4",
       "Kimi K3.1 Pro",
+      "Kimi K3.2 Flash",
       "DeepSeek V4.1 Flash",
       "Qwen 4 Max",
       "MiniMax M4",
@@ -242,23 +243,24 @@ window.LLM_PRICES = {
       "plans": {
         "Pro": {
           "fee": 19.99,
-          "quota_5h_by_model": { "Gemini 4 Carbon": 10, "Gemini 4 Neon": 30, "Gemini 4 Hydrogen": 30 },
-          "quota_weekly_by_model": { "Gemini 4 Carbon": 40, "Gemini 4 Neon": 120, "Gemini 4 Hydrogen": 120 }
+          "quota_5h_by_model": { "Gemini 4 Carbon": 10, "Gemini 4 Neon": 30, "Gemini Helium": 30, "Gemini 4 Hydrogen": 30 },
+          "quota_weekly_by_model": { "Gemini 4 Carbon": 40, "Gemini 4 Neon": 120, "Gemini Helium": 120, "Gemini 4 Hydrogen": 120 }
         },
         "Ultra 5x": {
           "fee": 99.99,
-          "quota_5h_by_model": { "Gemini 4 Carbon": 50, "Gemini 4 Neon": 150, "Gemini 4 Hydrogen": 150 },
-          "quota_weekly_by_model": { "Gemini 4 Carbon": 200, "Gemini 4 Neon": 600, "Gemini 4 Hydrogen": 600 }
+          "quota_5h_by_model": { "Gemini 4 Carbon": 50, "Gemini 4 Neon": 150, "Gemini Helium": 150, "Gemini 4 Hydrogen": 150 },
+          "quota_weekly_by_model": { "Gemini 4 Carbon": 200, "Gemini 4 Neon": 600, "Gemini Helium": 600, "Gemini 4 Hydrogen": 600 }
         },
         "Ultra 20x": {
           "fee": 199.99,
-          "quota_5h_by_model": { "Gemini 4 Carbon": 200, "Gemini 4 Neon": 600, "Gemini 4 Hydrogen": 600 },
-          "quota_weekly_by_model": { "Gemini 4 Carbon": 800, "Gemini 4 Neon": 2400, "Gemini 4 Hydrogen": 2400 }
+          "quota_5h_by_model": { "Gemini 4 Carbon": 200, "Gemini 4 Neon": 600, "Gemini Helium": 600, "Gemini 4 Hydrogen": 600 },
+          "quota_weekly_by_model": { "Gemini 4 Carbon": 800, "Gemini 4 Neon": 2400, "Gemini Helium": 2400, "Gemini 4 Hydrogen": 2400 }
         }
       },
       "models": [
         "Gemini 4 Carbon",
         "Gemini 4 Neon",
+        "Gemini Helium",
         "Gemini 4 Hydrogen",
         "Gemini 4 Argon"
       ],
@@ -668,6 +670,7 @@ window.LLM_PRICES = {
             "Grok 4.7",
             "Grok 4.6",
             "Gemini 3.8 Flash",
+            "Gemini Helium",
             "Gemini 4 Argon",
             "Gemini 4 Carbon",
             "Gemini 4 Neon",
@@ -707,6 +710,7 @@ window.LLM_PRICES = {
             "MiniMax M3": 47,
             "GLM-5.3-Flash": 100,
             "Gemini 3.8 Flash": 40,
+            "Gemini Helium": 15,
             "Qwen 3.7 Max": 33,
             "Qwen 3.7 Plus": 33,
             "Qwen 3.6 Plus": 33,
@@ -773,6 +777,7 @@ window.LLM_PRICES = {
             "MiniMax M3": 57,
             "GLM-5.3-Flash": 110,
             "Gemini 3.8 Flash": 50,
+            "Gemini Helium": 25,
             "Gemini 4 Argon": 20,
             "Gemini 4 Carbon": 30,
             "Gemini 4 Neon": 20,
@@ -835,6 +840,7 @@ window.LLM_PRICES = {
             "MiniMax M3": 150,
             "GLM-5.3-Flash": 150,
             "Gemini 3.8 Flash": 150,
+            "Gemini Helium": 150,
             "Gemini 4 Argon": 100,
             "Gemini 4 Carbon": 100,
             "Gemini 4 Neon": 100,
@@ -895,6 +901,7 @@ window.LLM_PRICES = {
             "MiniMax M3": 300,
             "GLM-5.3-Flash": 300,
             "Gemini 3.8 Flash": 300,
+            "Gemini Helium": 300,
             "Gemini 4 Argon": 200,
             "Gemini 4 Carbon": 200,
             "Gemini 4 Neon": 200,
@@ -951,6 +958,7 @@ window.LLM_PRICES = {
         "Grok 4.6",
         "Grok 4.5",
         "Gemini 3.8 Flash",
+        "Gemini Helium",
         "Gemini 4 Argon",
         "Gemini 4 Carbon",
         "Gemini 4 Neon",
@@ -1583,6 +1591,12 @@ window.LLM_PRICES = {
         "stats": { "cache_write": 20542396, "cache_hit": 106412879, "output": 1027222 }
       },
       "models": {
+        "Gemini Helium": {
+          "default": {
+            "usd": { "input": 1.5, "cache_hit": 0.075, "output": 7.5 },
+            "commandcode": { "input": 1.5, "cache_hit": 0.075, "output": 7.5 }
+          }
+        },
         "Gemini 4 Carbon": {
           "default": [
             {
